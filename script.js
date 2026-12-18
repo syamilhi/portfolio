@@ -130,7 +130,7 @@
   const navContactBtn = document.getElementById('nav-contact-btn');
   const modalCloseBtn = document.getElementById('modal-close-btn');
   const emailCopyContainer = document.getElementById('email-copy-container');
-  const emailAddress = 'syamilhedison@gmail.com';
+  const emailAddress = 'syamilhidev@gmail.com';
 
   function copyTextToClipboard(text) {
     if (navigator.clipboard && navigator.clipboard.writeText) {
@@ -148,7 +148,7 @@
     ta.select();
     try {
       document.execCommand('copy');
-    } catch (_) {}
+    } catch (_) { }
     document.body.removeChild(ta);
   }
 

@@ -617,6 +617,7 @@ code {
   font-weight: 500;
   color: var(--ink);
   text-align: right;
+  white-space: nowrap;
   transition: transform 0.2s var(--ease-spring);
 }
 
